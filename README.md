@@ -75,3 +75,7 @@ With the survey data, the notebook should give:
 ## Citation
 
 Please cite the paper: Markey G, Skerker J, Osman K K and Fletcher S. *Water Affordability and Assistance for Households Without Utility Accounts*. Publication details will be added.
+
+## AI Disclosure 
+
+Claude Opus 5.6 was used to (1) clean the original analysis file for Git upload and (2) to create the synthetic data file.
