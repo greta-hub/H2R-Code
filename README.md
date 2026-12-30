@@ -1,6 +1,6 @@
 # Water Affordability and Assistance for Households Without Utility Accounts
 
-Analysis code for the paper by Greta Markey, Jennifer Skerker, Khalid K. Osman and Sarah Fletcher (Stanford University), conducted in partnership with the Santa Cruz Water Department.
+Analysis code for the paper "Water Affordability and Assistance for Households Without Utility Accounts."
 
 Many renters pay for water through a landlord or property manager (a *broker*) and have no account with the water utility. These *hard-to-reach* (H2R) households are often missed by affordability assessments and customer assistance programs (CAPs). Using surveys of 103 H2R residents and 70 brokers in Santa Cruz, California, the code:
 
