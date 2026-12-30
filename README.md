@@ -75,9 +75,3 @@ With the survey data, the notebook should give:
 ## Citation
 
 Please cite the paper: Markey G, Skerker J, Osman K K and Fletcher S. *Water Affordability and Assistance for Households Without Utility Accounts*. Publication details will be added.
-
-## Contact
-
-Contact the corresponding authors, Greta Markey and Sarah Fletcher, Civil and Environmental Engineering, Stanford University.
-
-This work was funded by the Stanford Office for Community Engagement and is based upon work supported by the NSF under grant no. 2337668.
