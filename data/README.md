@@ -1,7 +1,5 @@
 # Data
 
-The survey responses are confidential under Stanford IRB approval and are not shared here. **Never commit files from `data/private/`.** The repository's `.gitignore` blocks that folder and all spreadsheet files.
-
 The complete survey instruments are in Section S1 of the Supplementary Information.
 
 ## Required files
